@@ -1,0 +1,8 @@
+{
+  "name": "AZKO Area 7 Portal",
+  "description": "Aplikasi mobile Android & PWA untuk monitoring Area 7 AZKO dengan Home Quick Access, kategori responsif, seluruh menu laporan operasional, dan notifikasi pembaruan real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
